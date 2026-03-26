@@ -1,0 +1,269 @@
+/* --- LARGER SCALE BATSMAN POSE (VECTOR STYLE) --- */
+
+.batsman-container {
+  position: relative;
+  width: 400px;
+  height: 350px;
+  margin: 0 auto;
+  margin-top: 50px;
+  border-bottom: 3px solid #333; /* Darker ground line */
+}
+
+/* Head & Helmet */
+.head {
+  position: absolute;
+  top: 50px;
+  left: 170px;
+  width: 50px;
+  height: 50px;
+  background-color: #233273; /* Dark Blue Helmet */
+  border-radius: 40% 40% 10px 10px; /* Shaped more like a helmet */
+  z-index: 5;
+}
+
+.visor {
+  position: absolute;
+  top: 20px;
+  right: -8px; 
+  width: 25px;
+  height: 25px;
+  background-color: #dce251; /* Yellow Face */
+  border-radius: 4px;
+}
+
+/* The Body - Shirt */
+.torso {
+  position: absolute;
+  top: 110px; 
+  left: 160px;
+  width: 60px;
+  height: 90px;
+  /* Use the custom variable here! */
+  background-color: var(--team-color, #0860c4); 
+  border-radius: 8px 8px 15px 15px;
+  transform: rotate(25deg); 
+  z-index: 4;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Left Leg (Back Leg) - Pants */
+.left-leg-upper {
+  position: absolute;
+  top: 90px; 
+  left: 10px;
+  width: 26px;
+  height: 90px; 
+  /* Use the custom variable here! */
+  background-color: var(--team-color, #0860c4); 
+  transform-origin: top center;
+  transform: rotate(15deg); 
+  z-index: 1;
+  border-radius: 5px;
+  transition: transform 0.2s ease-in-out;
+}
+
+
+
+/* Left Knee & Shin - Pads & Shoes */
+.left-leg-lower {
+  position: absolute;
+  top: 80px; 
+  left: 0px;
+  width: 26px;
+  height: 100px; 
+  background-color: #88d927; /* Bright Green Pads */
+  border-right: 5px solid #5ca11b; /* Dark Green Pad Strap Detail */
+  transform-origin: top center;
+  transform: rotate(20deg); 
+  border-radius: 8px;
+}
+/* The Left Shoe */
+.left-leg-lower::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: -5px;
+  width: 36px;
+  height: 15px;
+  background-color: #233273; /* Dark Blue Shoe */
+  border-radius: 10px 15px 5px 5px;
+}
+
+/* Right Leg (Front Leg) - Pants */
+/* Right Leg (Front Leg) - Pants */
+.right-leg-upper {
+  position: absolute;
+  top: 90px;
+  left: 30px;
+  width: 28px;
+  height: 80px;
+  /* Use the custom variable here! */
+  background-color: var(--team-color, #0860c4); 
+  transform-origin: top center;
+  transform: rotate(-95deg); 
+  z-index: 3;
+  border-radius: 5px;
+  transition: transform 0.2s ease-in-out;
+}
+
+/* Right Knee & Shin - Pads & Shoes */
+.right-leg-lower {
+  position: absolute;
+  top: 65px; 
+  left: 0px;
+  width: 28px;
+  height: 95px; 
+  background-color: #88d927; /* Bright Green Pads */
+  border-right: 5px solid #5ca11b; /* Dark Green Pad Strap Detail */
+  transform-origin: top center;
+  transform: rotate(90deg); 
+  border-radius: 8px;
+}
+/* The Right Shoe */
+.right-leg-lower::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: -5px;
+  width: 38px;
+  height: 15px;
+  background-color: #233273; /* Dark Blue Shoe */
+  border-radius: 10px 15px 5px 5px;
+}
+
+/* Left Arm (Back Arm) - Short Sleeves! */
+.left-arm-upper {
+  position: absolute;
+  top: 15px;
+  left: 10px;
+  width: 20px;
+  height: 60px; 
+  /* Gradient makes the top half blue (sleeve) and bottom half yellow (skin) */
+  background: linear-gradient(to bottom, #0860c4 40%, #dce251 40%);
+  transform-origin: top center;
+  transform: rotate(-45deg); 
+  z-index: 2;
+  border-radius: 10px;
+}
+
+.left-arm-lower {
+  position: absolute;
+  top: 50px; 
+  left: 0px;
+  width: 20px;
+  height: 60px; 
+  background-color: #dce251; /* Yellow Skin */
+  transform-origin: top center;
+  transform: rotate(-30deg); 
+  border-radius: 10px;
+}
+/* The Left Glove */
+.left-arm-lower::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: -3px;
+  width: 26px;
+  height: 25px;
+  background-color: #6a737b; /* Grey Glove */
+  border-radius: 6px;
+}
+
+/* Right Arm (Front Arm) - Short Sleeves! */
+.right-arm-upper {
+  position: absolute;
+  top: 15px;
+  left: 30px;
+  width: 22px;
+  height: 60px;
+  background: linear-gradient(to bottom, #0860c4 40%, #dce251 40%);
+  transform-origin: top center;
+  transform: rotate(-100deg); 
+  z-index: 5;
+  border-radius: 10px;
+}
+
+.right-arm-lower {
+  position: absolute;
+  top: 55px; 
+  left: 0px;
+  width: 22px;
+  height: 60px;
+  background-color: #dce251; /* Yellow Skin */
+  transform-origin: top center;
+  transform: rotate(90deg); 
+  border-radius: 10px;
+}
+/* The Right Glove */
+.right-arm-lower::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: -3px;
+  width: 28px;
+  height: 28px;
+  background-color: #6a737b; /* Grey Glove */
+  border-radius: 6px;
+}
+
+/* The Bat */
+.bat {
+  position: absolute;
+  bottom: -130px; 
+  left: -2px;
+  width: 16px;
+  height: 140px; 
+  background-color: #8f612d; /* Brown Wood */
+  border-radius: 0 0 8px 8px; /* Tapered at the bottom */
+  transform-origin: top center;
+  transform: rotate(0deg); 
+  z-index: 6; /* Bring bat above the gloves */
+}
+
+/* ========================================= */
+/* --- TRANSITIONS AND ANIMATIONS ---------- */
+/* ========================================= */
+
+.left-arm-upper, .left-arm-lower, .right-arm-upper, .right-arm-lower, .bat {
+  transition: transform 0.2s ease-in-out;
+}
+
+.batsman-container.swinging .right-arm-upper { transform: rotate(-160deg); }
+.batsman-container.swinging .right-arm-lower { transform: rotate(30deg); }
+.batsman-container.swinging .left-arm-upper { transform: rotate(-130deg); }
+.batsman-container.swinging .left-arm-lower { transform: rotate(10deg); }
+.batsman-container.swinging .bat { transform: rotate(60deg); }
+
+.left-leg-upper, .left-leg-lower, .right-leg-upper, .right-leg-lower {
+  transition: transform 0.2s ease-in-out;
+}
+
+.batsman-container.swinging .right-leg-upper { transform: rotate(-85deg); }
+.batsman-container.swinging .right-leg-lower { transform: rotate(70deg); }
+.batsman-container.swinging .left-leg-upper { transform: rotate(25deg); }
+.batsman-container.swinging .left-leg-lower { transform: rotate(40deg); }
+.torso { transition: transform 0.2s ease-in-out; }
+.batsman-container.swinging .torso { transform: rotate(15deg); }
+
+/* ========================================= */
+/* --- AGGRESSIVE STANCE ------------------- */
+/* ========================================= */
+
+.batsman-container.aggressive .torso { transform: rotate(15deg); }
+.batsman-container.aggressive .left-leg-upper { transform: rotate(5deg); }
+.batsman-container.aggressive .left-leg-lower { transform: rotate(40deg); } 
+.batsman-container.aggressive .right-leg-upper { transform: rotate(-70deg); }
+.batsman-container.aggressive .right-leg-lower { transform: rotate(35deg); } 
+.batsman-container.aggressive .right-arm-upper { transform: rotate(-60deg); } 
+.batsman-container.aggressive .right-arm-lower { transform: rotate(100deg); } 
+.batsman-container.aggressive .left-arm-upper { transform: rotate(50deg); } 
+.batsman-container.aggressive .left-arm-lower { transform: rotate(-90deg); } 
+.batsman-container.aggressive .bat { transform: rotate(40deg); }
+
+.batsman-container.aggressive.swinging .right-arm-upper { transform: rotate(-160deg); }
+.batsman-container.aggressive.swinging .right-arm-lower { transform: rotate(10deg); }
+.batsman-container.aggressive.swinging .left-arm-upper { transform: rotate(-130deg); }
+.batsman-container.aggressive.swinging .left-arm-lower { transform: rotate(0deg); }
+.batsman-container.aggressive.swinging .bat { transform: rotate(50deg); }
+.batsman-container.aggressive.swinging .right-leg-upper { transform: rotate(-60deg); }
+.batsman-container.aggressive.swinging .right-leg-lower { transform: rotate(60deg); }

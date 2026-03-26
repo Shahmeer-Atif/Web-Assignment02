@@ -1,0 +1,41 @@
+.wicket-container {
+  position: absolute;
+  bottom: 0px;
+  left: -20px; /* Positioned relative to the scaled-down batsman */
+  width: 15px;
+  height: 50px;
+  z-index: 5;
+  transition: transform 0.5s ease-out, opacity 0.5s ease-out;
+}
+
+.stump {
+  position: absolute;
+  bottom: 0;
+  width: 3px;
+  height: 40px;
+  background-color: #8f612d; /* Wooden wood color */
+  border-radius: 2px 2px 0 0;
+}
+
+.left-stump { left: 0; }
+.middle-stump { left: 6px; }
+.right-stump { left: 12px; }
+
+.bail {
+  position: absolute;
+  top: 0;
+  width: 6px;
+  height: 2px;
+  background-color: #8f612d;
+  border-radius: 1px;
+  z-index: 6;
+}
+
+.left-bail { left: 1px; }
+.right-bail { left: 8px; }
+
+/* The new falling animation when a wicket is taken */
+.wicket-container.falling {
+  transform: rotate(70deg) translate(20px, 30px);
+  opacity: 0.5;
+}
